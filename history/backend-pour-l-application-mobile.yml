@@ -1,7 +1,7 @@
 url: $BACKEND_URL/restaurants
 status: up
 code: 204
-responseTime: 2640
-lastUpdated: 2026-12-20T01:33:40.977Z
+responseTime: 2294
+lastUpdated: 2026-12-21T01:43:12.553Z
 startTime: 2026-01-03T10:05:08.349Z
 generator: Upptime <https://github.com/upptime/upptime>
